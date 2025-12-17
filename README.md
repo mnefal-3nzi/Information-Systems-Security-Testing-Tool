@@ -43,8 +43,9 @@
  ![عرض مرئي لعمل السكربت](DrmnefTool.gif)
 
 
-## المؤلف
+## 📞 التواصل
+- **المطور:** Mnef Alenzi (Drmnef)
+- **البريد:** mnefal3nzi@gmail.com
+- **GitHub:** https://github.com/mnefal-3nzi
 
-منيف المضياني (Drmnef)  
-📧 Dr.mnef@gmail.com
-
+---
